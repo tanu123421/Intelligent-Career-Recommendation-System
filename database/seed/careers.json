@@ -1,0 +1,816 @@
+[
+  {
+    "slug": "data-scientist",
+    "title": "Data Scientist",
+    "category": "Data & Artificial Intelligence",
+    "short_description": "Extracts actionable insights and predictive intelligence from complex structured and unstructured datasets using statistical modeling and machine learning.",
+    "full_description": "Data Scientists apply statistical methods, machine learning algorithms, and domain expertise to solve high-impact organizational problems. They clean and explore large datasets, formulate predictive hypotheses, build and validate models, and translate quantitative findings into strategic business recommendations.",
+    "salary_range": "₹6,50,000 - ₹18,00,000 / $90,000 - $150,000",
+    "job_outlook": "High Demand across Tech, Finance, Healthcare & E-Commerce",
+    "primary_domains": ["Data Science", "Machine Learning", "Artificial Intelligence", "Analytics"],
+    "skills": [
+      {"skill_name": "Python", "required_level": 4.5, "importance": 3.0, "is_core": true},
+      {"skill_name": "SQL", "required_level": 4.0, "importance": 3.0, "is_core": true},
+      {"skill_name": "Pandas", "required_level": 4.5, "importance": 3.0, "is_core": true},
+      {"skill_name": "NumPy", "required_level": 4.0, "importance": 2.5, "is_core": false},
+      {"skill_name": "Scikit-learn", "required_level": 4.0, "importance": 3.0, "is_core": true},
+      {"skill_name": "Data Visualization", "required_level": 3.5, "importance": 2.0, "is_core": false},
+      {"skill_name": "Feature Engineering", "required_level": 4.0, "importance": 2.5, "is_core": false},
+      {"skill_name": "Matplotlib", "required_level": 3.0, "importance": 1.5, "is_core": false},
+      {"skill_name": "Seaborn", "required_level": 3.0, "importance": 1.5, "is_core": false},
+      {"skill_name": "Deep Learning", "required_level": 3.0, "importance": 2.0, "is_core": false},
+      {"skill_name": "Git", "required_level": 3.0, "importance": 2.0, "is_core": false}
+    ],
+    "roadmaps": [
+      {
+        "stage_order": 1,
+        "stage_title": "Foundational Mathematics & Python Mastery",
+        "estimated_weeks": 4,
+        "topics": ["Python OOP & Data Structures", "Linear Algebra & Matrix Operations", "Descriptive & Inferential Statistics", "SQL Queries & Joins"],
+        "recommended_courses": ["Python for Data Science (Kaggle / Coursera)", "Khan Academy Linear Algebra & Statistics"],
+        "hands_on_projects": ["Exploratory Data Analysis on Real-World Datasets", "Relational Database Sales Analysis with SQL"]
+      },
+      {
+        "stage_order": 2,
+        "stage_title": "Data Wrangling & Statistical Modeling",
+        "estimated_weeks": 6,
+        "topics": ["Pandas & NumPy Deep Dive", "Data Cleaning & Imputation Techniques", "Hypothesis Testing & A/B Testing", "Seaborn & Matplotlib Visualization"],
+        "recommended_courses": ["Applied Data Science with Python (University of Michigan)", "Data Analysis with Python (freeCodeCamp)"],
+        "hands_on_projects": ["Customer Churn Exploratory Analysis", "Automated Data Cleaning & Reporting Pipeline"]
+      },
+      {
+        "stage_order": 3,
+        "stage_title": "Applied Machine Learning & Evaluation",
+        "estimated_weeks": 8,
+        "topics": ["Supervised Learning (Regression & Classification)", "Unsupervised Learning (K-Means, PCA)", "Cross-Validation & Hyperparameter Tuning", "Scikit-learn Pipeline Construction"],
+        "recommended_courses": ["Machine Learning Specialization by Andrew Ng (Coursera)", "Scikit-learn Official Tutorial Series"],
+        "hands_on_projects": ["Housing Price Prediction Model", "Credit Risk Classification with Explainable Feature Importance"]
+      },
+      {
+        "stage_order": 4,
+        "stage_title": "Advanced Topics, Deployment & Portfolio",
+        "estimated_weeks": 6,
+        "topics": ["Model Packaging & REST API Integration", "Intro to Deep Learning & Neural Nets", "Model Monitoring & Drift Detection", "Technical Portfolio & Case Study Documentation"],
+        "recommended_courses": ["Full Stack Deep Learning", "FastAPI for Machine Learning Microservices"],
+        "hands_on_projects": ["End-to-End Prediction Service with FastAPI & Docker", "Kaggle Competition Capstone Project"]
+      }
+    ]
+  },
+  {
+    "slug": "data-analyst",
+    "title": "Data Analyst",
+    "category": "Data & Artificial Intelligence",
+    "short_description": "Translates complex data into actionable operational insights, reports, and interactive dashboards to guide business decision-making.",
+    "full_description": "Data Analysts gather, clean, and study data sets to help organizations make better decisions. They develop automated business reports, build dynamic dashboards, spot emerging market trends, and present visual narratives to both technical teams and business stakeholders.",
+    "salary_range": "₹4,50,000 - ₹12,00,000 / $65,000 - $105,000",
+    "job_outlook": "Consistently Strong Demand across Enterprise & Mid-Market Firms",
+    "primary_domains": ["Analytics", "Business Intelligence", "Data Science"],
+    "skills": [
+      {"skill_name": "SQL", "required_level": 4.5, "importance": 3.0, "is_core": true},
+      {"skill_name": "Advanced Excel", "required_level": 4.5, "importance": 3.0, "is_core": true},
+      {"skill_name": "Power BI", "required_level": 4.0, "importance": 3.0, "is_core": true},
+      {"skill_name": "Tableau", "required_level": 3.5, "importance": 2.5, "is_core": false},
+      {"skill_name": "Python", "required_level": 3.0, "importance": 2.5, "is_core": false},
+      {"skill_name": "Pandas", "required_level": 3.5, "importance": 2.5, "is_core": false},
+      {"skill_name": "Data Visualization", "required_level": 4.0, "importance": 3.0, "is_core": true},
+      {"skill_name": "Business Requirements Gathering", "required_level": 3.5, "importance": 2.0, "is_core": false}
+    ],
+    "roadmaps": [
+      {
+        "stage_order": 1,
+        "stage_title": "Spreadsheet Mastery & Business Statistics",
+        "estimated_weeks": 3,
+        "topics": ["Advanced Excel (XLOOKUP, Nested Formulas)", "Pivot Tables & Power Pivot", "Data Cleaning in Spreadsheets", "Key Business Metrics (ROI, CAC, LTV)"],
+        "recommended_courses": ["Excel Skills for Business (Macquarie University)", "Statistics for Data Analysis"],
+        "hands_on_projects": ["Retail Sales & Margin Performance Spreadsheet", "Customer Cohort Retention Analysis"]
+      },
+      {
+        "stage_order": 2,
+        "stage_title": "Relational Databases & SQL Analytics",
+        "estimated_weeks": 4,
+        "topics": ["Complex Joins & Subqueries", "Window Functions (RANK, DENSE_RANK, LEAD, LAG)", "Aggregations & Grouping Sets", "Database Indexing & Query Optimization"],
+        "recommended_courses": ["SQL for Data Analytics (Mode Analytics / Coursera)", "PostgreSQL Tutorial for Beginners"],
+        "hands_on_projects": ["E-Commerce Transaction Analysis with SQL", "Subscription Churn Query Suite"]
+      },
+      {
+        "stage_order": 3,
+        "stage_title": "Interactive BI Dashboards (Power BI & Tableau)",
+        "estimated_weeks": 5,
+        "topics": ["Data Modeling & Star Schema", "DAX Formulas & Measures in Power BI", "Calculated Fields & LOD Expressions in Tableau", "Visual Storytelling Best Practices"],
+        "recommended_courses": ["Microsoft Power BI Data Analyst (PL-300)", "Tableau Desktop Specialist Preparation"],
+        "hands_on_projects": ["Executive KPI Business Dashboard", "Healthcare Operations Capacity Dashboard"]
+      },
+      {
+        "stage_order": 4,
+        "stage_title": "Python for Analytics & Business Storytelling",
+        "estimated_weeks": 4,
+        "topics": ["Automating Reports with Pandas", "Seaborn Visual Analysis", "Presenting Findings to Non-Technical Audiences", "Portfolio Documentation on GitHub"],
+        "recommended_courses": ["Python Data Analysis (DataCamp)", "Storytelling with Data by Cole Nussbaumer Knaflic"],
+        "hands_on_projects": ["Automated Weekly Business Reporting Script", "End-to-End Analytics Case Study with Presentation Deck"]
+      }
+    ]
+  },
+  {
+    "slug": "machine-learning-engineer",
+    "title": "Machine Learning Engineer",
+    "category": "Data & Artificial Intelligence",
+    "short_description": "Designs, builds, and deploys production machine learning systems, data pipelines, and scalable inference infrastructure.",
+    "full_description": "Machine Learning Engineers bridge data science and software engineering. They take theoretical ML prototypes and productionize them at scale, optimizing model training efficiency, managing feature stores, building automated inference pipelines, and monitoring model latency and drift in live production environments.",
+    "salary_range": "₹7,50,000 - ₹22,00,000 / $105,000 - $170,000",
+    "job_outlook": "Rapidly Accelerating Demand driven by Generative AI & Automation",
+    "primary_domains": ["Machine Learning", "Artificial Intelligence", "Software Engineering", "Cloud & DevOps"],
+    "skills": [
+      {"skill_name": "Python", "required_level": 4.5, "importance": 3.0, "is_core": true},
+      {"skill_name": "Scikit-learn", "required_level": 4.5, "importance": 3.0, "is_core": true},
+      {"skill_name": "PyTorch", "required_level": 4.0, "importance": 3.0, "is_core": true},
+      {"skill_name": "TensorFlow", "required_level": 3.5, "importance": 2.0, "is_core": false},
+      {"skill_name": "Docker", "required_level": 4.0, "importance": 2.5, "is_core": false},
+      {"skill_name": "FastAPI", "required_level": 4.0, "importance": 2.5, "is_core": false},
+      {"skill_name": "Deep Learning", "required_level": 4.0, "importance": 3.0, "is_core": true},
+      {"skill_name": "CI/CD", "required_level": 3.5, "importance": 2.0, "is_core": false},
+      {"skill_name": "Git", "required_level": 4.0, "importance": 2.5, "is_core": true},
+      {"skill_name": "Linux Administration", "required_level": 3.5, "importance": 2.0, "is_core": false}
+    ],
+    "roadmaps": [
+      {
+        "stage_order": 1,
+        "stage_title": "Production Python & Algorithms for ML",
+        "estimated_weeks": 4,
+        "topics": ["Python Performance & Vectorization", "Data Structures & Computational Complexity", "Unit Testing & Packaging", "Git Version Control Workflows"],
+        "recommended_courses": ["Clean Code in Python", "Data Structures and Algorithms in Python"],
+        "hands_on_projects": ["Custom Matrix Computation Library", "Automated Unit-Tested ML Data Preprocessor"]
+      },
+      {
+        "stage_order": 2,
+        "stage_title": "Applied Machine Learning & Deep Learning",
+        "estimated_weeks": 7,
+        "topics": ["Scikit-learn Pipelines & Feature Transformers", "PyTorch Tensors, Autograd & Modules", "Convolutional & Recurrent Architectures", "Optimization Algorithms (Adam, SGD)"],
+        "recommended_courses": ["Deep Learning Specialization (deeplearning.ai)", "PyTorch for Deep Learning Bootcamp"],
+        "hands_on_projects": ["Image Classification Service with PyTorch", "Tabular Fraud Detection Pipeline"]
+      },
+      {
+        "stage_order": 3,
+        "stage_title": "Model Serving & Containerization",
+        "estimated_weeks": 6,
+        "topics": ["FastAPI Model Microservice Architecture", "Batch vs Real-Time Streaming Inference", "Docker Containerization of Models", "Benchmarking Latency & GPU Optimization"],
+        "recommended_courses": ["Machine Learning Engineering for Production (MLOps) by Andrew Ng", "Docker and Kubernetes for Developers"],
+        "hands_on_projects": ["Containerized Sentiment Analysis Microservice", "Asynchronous Prediction API with Redis Queue"]
+      },
+      {
+        "stage_order": 4,
+        "stage_title": "MLOps, Monitoring & Model Lifecycle",
+        "estimated_weeks": 6,
+        "topics": ["Continuous Integration for ML (GitHub Actions)", "Model Registry & Versioning (MLflow / DVC)", "Data & Concept Drift Monitoring", "Cloud Deployment on AWS/GCP"],
+        "recommended_courses": ["Made With ML (MLOps Course)", "AWS Certified Machine Learning - Specialty"],
+        "hands_on_projects": ["Automated Retraining Pipeline with GitHub Actions", "Production ML Service Monitored with Prometheus"]
+      }
+    ]
+  },
+  {
+    "slug": "ai-engineer",
+    "title": "AI Engineer",
+    "category": "Data & Artificial Intelligence",
+    "short_description": "Builds intelligent software applications integrating large language models, neural architectures, computer vision, and cognitive APIs.",
+    "full_description": "AI Engineers build next-generation software products that leverage state-of-the-art Artificial Intelligence. They specialize in integrating Foundation Models (LLMs), prompt engineering, Retrieval-Augmented Generation (RAG), vector databases, and fine-tuning models to solve practical domain problems safely and reliably.",
+    "salary_range": "₹8,00,000 - ₹24,00,000 / $110,000 - $180,000",
+    "job_outlook": "Exceptional Growth fueled by Enterprise Generative AI Adoption",
+    "primary_domains": ["Artificial Intelligence", "Natural Language Processing", "Machine Learning", "Software Engineering"],
+    "skills": [
+      {"skill_name": "Python", "required_level": 4.5, "importance": 3.0, "is_core": true},
+      {"skill_name": "Natural Language Processing", "required_level": 4.5, "importance": 3.0, "is_core": true},
+      {"skill_name": "Deep Learning", "required_level": 4.0, "importance": 3.0, "is_core": true},
+      {"skill_name": "PyTorch", "required_level": 4.0, "importance": 2.5, "is_core": false},
+      {"skill_name": "FastAPI", "required_level": 4.0, "importance": 2.5, "is_core": false},
+      {"skill_name": "RESTful APIs", "required_level": 4.0, "importance": 2.5, "is_core": true},
+      {"skill_name": "Docker", "required_level": 3.5, "importance": 2.0, "is_core": false},
+      {"skill_name": "Git", "required_level": 4.0, "importance": 2.5, "is_core": true}
+    ],
+    "roadmaps": [
+      {
+        "stage_order": 1,
+        "stage_title": "Python & NLP Foundations",
+        "estimated_weeks": 4,
+        "topics": ["Advanced Python for Async Applications", "Text Tokenization, Stemming & Lemmatization", "TF-IDF & Word Embeddings", "Working with HuggingFace Transformers"],
+        "recommended_courses": ["Hugging Face NLP Course", "CS224N: Natural Language Processing with Deep Learning (Stanford)"],
+        "hands_on_projects": ["Semantic Search Engine using Cosine Similarity", "Text Summarization Tool with Pretrained Transformers"]
+      },
+      {
+        "stage_order": 2,
+        "stage_title": "LLMs, Prompt Engineering & RAG Architecture",
+        "estimated_weeks": 6,
+        "topics": ["Prompt Engineering Best Practices", "Retrieval-Augmented Generation (RAG)", "Vector Databases (Chroma, FAISS, Pinecone)", "Context Window Management & Chunking"],
+        "recommended_courses": ["Generative AI with Large Language Models (Coursera)", "Building Systems with ChatGPT API (DeepLearning.AI)"],
+        "hands_on_projects": ["Document Q&A Bot using RAG & Vector Embeddings", "AI Research Assistant with Citation Support"]
+      },
+      {
+        "stage_order": 3,
+        "stage_title": "AI Agent Systems & API Integration",
+        "estimated_weeks": 6,
+        "topics": ["Autonomous Tool-Using Agents (ReAct Pattern)", "Multi-Agent Coordination & Function Calling", "FastAPI Streaming & WebSocket Endpoints", "Rate Limiting & Token Cost Optimization"],
+        "recommended_courses": ["LangChain & LlamaIndex Mastery", "Advanced Agentic AI Architecture"],
+        "hands_on_projects": ["Autonomous Code Reviewer & Explainer Agent", "Customer Support Copilot with Live Tool Execution"]
+      },
+      {
+        "stage_order": 4,
+        "stage_title": "Fine-Tuning, Safety & Enterprise Deployment",
+        "estimated_weeks": 6,
+        "topics": ["Parameter-Efficient Fine-Tuning (LoRA / QLoRA)", "AI Safety, Hallucination Prevention & Guardrails", "Dockerizing AI Microservices", "CI/CD & Monitoring Token Drift"],
+        "recommended_courses": ["Full Stack LLM Application Engineering", "AI Safety and Alignment Fundamentals"],
+        "hands_on_projects": ["Domain-Specific Fine-Tuned Model Deployment", "Enterprise Knowledge Copilot with Safety Guardrails"]
+      }
+    ]
+  },
+  {
+    "slug": "software-developer",
+    "title": "Software Developer",
+    "category": "Software Engineering",
+    "short_description": "Builds robust, efficient, and maintainable software systems across diverse application domains using core engineering principles.",
+    "full_description": "Software Developers write clean, modular, and maintainable code to create software products and platforms. They solve computational challenges using data structures and algorithms, participate in code reviews, collaborate in agile teams, write automated test suites, and maintain legacy codebases.",
+    "salary_range": "₹5,00,000 - ₹16,00,000 / $75,000 - $130,000",
+    "job_outlook": "Universal Demand across all Modern Industries",
+    "primary_domains": ["Software Engineering", "Backend Development", "Application Development"],
+    "skills": [
+      {"skill_name": "Java", "required_level": 4.0, "importance": 3.0, "is_core": true},
+      {"skill_name": "Python", "required_level": 4.0, "importance": 3.0, "is_core": true},
+      {"skill_name": "SQL", "required_level": 4.0, "importance": 3.0, "is_core": true},
+      {"skill_name": "Git", "required_level": 4.0, "importance": 2.5, "is_core": true},
+      {"skill_name": "RESTful APIs", "required_level": 3.5, "importance": 2.5, "is_core": false},
+      {"skill_name": "Linux Administration", "required_level": 3.0, "importance": 2.0, "is_core": false},
+      {"skill_name": "Agile Methodology", "required_level": 3.5, "importance": 2.0, "is_core": false}
+    ],
+    "roadmaps": [
+      {
+        "stage_order": 1,
+        "stage_title": "Programming Core & Object-Oriented Design",
+        "estimated_weeks": 4,
+        "topics": ["OOP Principles (Encapsulation, Inheritance, Polymorphism)", "Data Structures (Arrays, Lists, Stacks, Queues, Trees)", "Algorithms (Searching, Sorting, Recursion)", "Memory Management & Debugging"],
+        "recommended_courses": ["Java Programming and Software Engineering Fundamentals (Duke)", "Algorithms Specialization (Stanford)"],
+        "hands_on_projects": ["Library Management System with File Persistence", "Custom Data Structure Implementations"]
+      },
+      {
+        "stage_order": 2,
+        "stage_title": "Databases & Clean Software Architecture",
+        "estimated_weeks": 5,
+        "topics": ["Relational Database Design & Normalization", "SOLID Principles & Design Patterns", "Unit Testing & Test-Driven Development (TDD)", "Version Control with Git & Branching Strategies"],
+        "recommended_courses": ["Design Patterns in Modern Java/Python", "Database Systems Concepts"],
+        "hands_on_projects": ["Banking Account Ledger with Full Test Suite", "Inventory Management Database Application"]
+      },
+      {
+        "stage_order": 3,
+        "stage_title": "API Development & Networking",
+        "estimated_weeks": 5,
+        "topics": ["HTTP Protocols, Status Codes & Headers", "RESTful Web Service Design", "JSON Serialization & Data Validation", "Third-Party API Integration & Error Handling"],
+        "recommended_courses": ["Building RESTful Web Services", "Computer Networking: A Top-Down Approach"],
+        "hands_on_projects": ["Student Record Management REST API", "Weather Aggregator Service with External API Consumption"]
+      },
+      {
+        "stage_order": 4,
+        "stage_title": "Software Lifecycle, CI/CD & Team Collaboration",
+        "estimated_weeks": 4,
+        "topics": ["Agile Sprints & Issue Tracking", "Automated CI/CD with GitHub Actions", "Docker Containerization Basics", "Comprehensive System Documentation"],
+        "recommended_courses": ["DevOps Culture and Mindset", "Software Engineering: Software Design and Architecture"],
+        "hands_on_projects": ["Full Multi-Tier Application with Automated Tests", "Open Source Contribution on GitHub"]
+      }
+    ]
+  },
+  {
+    "slug": "full-stack-developer",
+    "title": "Full Stack Developer",
+    "category": "Software Engineering",
+    "short_description": "Engineers complete web solutions end-to-end, managing both frontend responsive interfaces and backend server architectures.",
+    "full_description": "Full Stack Developers possess the versatility to build and maintain every layer of a modern web application. From crafting accessible UI components and client-side routing to designing scalable database schemas, backend APIs, authentication mechanisms, and cloud deployments.",
+    "salary_range": "₹6,00,000 - ₹18,00,000 / $85,000 - $145,000",
+    "job_outlook": "High Flexibility & Constant Demand in Startups and Tech Enterprises",
+    "primary_domains": ["Web Development", "Software Engineering", "Full Stack Development"],
+    "skills": [
+      {"skill_name": "JavaScript", "required_level": 4.5, "importance": 3.0, "is_core": true},
+      {"skill_name": "React", "required_level": 4.0, "importance": 3.0, "is_core": true},
+      {"skill_name": "Node.js", "required_level": 4.0, "importance": 3.0, "is_core": true},
+      {"skill_name": "HTML5", "required_level": 4.5, "importance": 2.5, "is_core": true},
+      {"skill_name": "CSS3", "required_level": 4.0, "importance": 2.5, "is_core": true},
+      {"skill_name": "PostgreSQL", "required_level": 3.5, "importance": 2.5, "is_core": false},
+      {"skill_name": "MongoDB", "required_level": 3.5, "importance": 2.0, "is_core": false},
+      {"skill_name": "Tailwind CSS", "required_level": 4.0, "importance": 2.0, "is_core": false},
+      {"skill_name": "RESTful APIs", "required_level": 4.0, "importance": 3.0, "is_core": true},
+      {"skill_name": "Git", "required_level": 4.0, "importance": 2.5, "is_core": true}
+    ],
+    "roadmaps": [
+      {
+        "stage_order": 1,
+        "stage_title": "Modern Frontend Fundamentals",
+        "estimated_weeks": 4,
+        "topics": ["Semantic HTML5 & Modern CSS3", "Tailwind CSS Layouts & Responsive Flex/Grid", "JavaScript ES6+ (Async/Await, Destructuring, Closures)", "DOM Manipulation & Event Loop"],
+        "recommended_courses": ["The Complete Web Development Bootcamp", "JavaScript: The Advanced Concepts"],
+        "hands_on_projects": ["Responsive Product Landing Page", "Interactive Task Tracker with LocalStorage"]
+      },
+      {
+        "stage_order": 2,
+        "stage_title": "Component-Driven UI with React",
+        "estimated_weeks": 5,
+        "topics": ["React Hooks (useState, useEffect, useMemo)", "State Management & Component Architecture", "Client-Side Routing with React Router", "Consuming REST APIs & Handling Errors"],
+        "recommended_courses": ["React - The Complete Guide (Academind)", "Epic React by Kent C. Dodds"],
+        "hands_on_projects": ["E-Commerce Product Catalog with Cart Management", "Weather & Forecast Web App"]
+      },
+      {
+        "stage_order": 3,
+        "stage_title": "Backend Engineering & Database Design",
+        "estimated_weeks": 6,
+        "topics": ["Node.js & Express.js Server Setup", "RESTful API Architecture & Validation", "Relational Databases with PostgreSQL & ORM", "NoSQL with MongoDB & Mongoose", "JWT Authentication & Password Hashing"],
+        "recommended_courses": ["Node.js, Express, MongoDB & More (Jonas Schmedtmann)", "PostgreSQL for Everybody (University of Michigan)"],
+        "hands_on_projects": ["Secure User Authentication & Profile API", "Blogging Platform REST API with Database Relations"]
+      },
+      {
+        "stage_order": 4,
+        "stage_title": "End-to-End Integration, Testing & Deployment",
+        "estimated_weeks": 5,
+        "topics": ["Connecting React Frontend to Express/FastAPI Backend", "Integration Testing & End-to-End Tests", "Dockerizing Web Applications", "Deploying to Cloud Platforms (Vercel, Render, AWS)"],
+        "recommended_courses": ["Full Stack Open (University of Helsinki)", "Docker and Kubernetes for Web Developers"],
+        "hands_on_projects": ["Full-Stack Collaborative Project Management App", "Personal Portfolio with Live Production Projects"]
+      }
+    ]
+  },
+  {
+    "slug": "frontend-developer",
+    "title": "Frontend Developer",
+    "category": "Software Engineering",
+    "short_description": "Crafts accessible, high-performance, and visually engaging user interfaces for web applications.",
+    "full_description": "Frontend Developers build the interactive elements of web applications that users experience directly. They specialize in modern component architecture, state management, responsive CSS layouts, web accessibility (a11y), browser performance optimization, and seamless integration with backend APIs.",
+    "salary_range": "₹5,00,000 - ₹15,00,000 / $75,000 - $125,000",
+    "job_outlook": "Consistent Demand across Software Products, Agencies & Startups",
+    "primary_domains": ["Web Development", "UI/UX & Design", "Frontend Engineering"],
+    "skills": [
+      {"skill_name": "HTML5", "required_level": 4.5, "importance": 3.0, "is_core": true},
+      {"skill_name": "CSS3", "required_level": 4.5, "importance": 3.0, "is_core": true},
+      {"skill_name": "JavaScript", "required_level": 4.5, "importance": 3.0, "is_core": true},
+      {"skill_name": "TypeScript", "required_level": 3.5, "importance": 2.5, "is_core": false},
+      {"skill_name": "React", "required_level": 4.5, "importance": 3.0, "is_core": true},
+      {"skill_name": "Tailwind CSS", "required_level": 4.5, "importance": 2.5, "is_core": true},
+      {"skill_name": "Responsive Design", "required_level": 4.5, "importance": 3.0, "is_core": true},
+      {"skill_name": "RESTful APIs", "required_level": 3.5, "importance": 2.0, "is_core": false},
+      {"skill_name": "Git", "required_level": 3.5, "importance": 2.0, "is_core": false}
+    ],
+    "roadmaps": [
+      {
+        "stage_order": 1,
+        "stage_title": "Web Foundations & Responsive Styling",
+        "estimated_weeks": 3,
+        "topics": ["Semantic HTML5 & Accessibility Standards", "CSS Flexbox, Grid & Media Queries", "Tailwind CSS Utility Architecture", "Cross-Browser Compatibility"],
+        "recommended_courses": ["Responsive Web Design (freeCodeCamp)", "CSS - The Complete Guide"],
+        "hands_on_projects": ["Responsive SaaS Marketing Page", "CSS Animation Showcase & Card UI"]
+      },
+      {
+        "stage_order": 2,
+        "stage_title": "Deep-Dive JavaScript & TypeScript",
+        "estimated_weeks": 4,
+        "topics": ["ES6+ Syntax, Promises, Async/Await", "DOM Events, Bubbling & Delegation", "TypeScript Types, Interfaces & Generics", "Webpack / Vite Bundling Mechanics"],
+        "recommended_courses": ["JavaScript30 by Wes Bos", "Understanding TypeScript (Maximilian Schwarzmüller)"],
+        "hands_on_projects": ["Interactive Kanban Board in TypeScript", "Expense Tracker with Dynamic Chart Rendering"]
+      },
+      {
+        "stage_order": 3,
+        "stage_title": "Advanced React & State Management",
+        "estimated_weeks": 5,
+        "topics": ["Custom Hooks & Reusable Component Patterns", "React Router Navigation & URL State", "Context API & Global State Management", "Form Validation & Error Handling"],
+        "recommended_courses": ["React - The Complete Guide (Academind)", "Frontend Masters React Learning Path"],
+        "hands_on_projects": ["Streaming Platform UI Clone with Video Player", "Interactive Analytics Dashboard with Recharts"]
+      },
+      {
+        "stage_order": 4,
+        "stage_title": "Performance Optimization, Testing & Deployment",
+        "estimated_weeks": 4,
+        "topics": ["Lighthouse Audits, Core Web Vitals & Lazy Loading", "Unit Testing with Vitest & React Testing Library", "CI/CD Deployment to Vercel/Netlify", "Interactive Portfolio Deployment"],
+        "recommended_courses": ["Web Performance Fundamentals", "Testing React Applications"],
+        "hands_on_projects": ["High-Performance E-Commerce Storefront", "Production Portfolio Showcasing Case Studies"]
+      }
+    ]
+  },
+  {
+    "slug": "backend-developer",
+    "title": "Backend Developer",
+    "category": "Software Engineering",
+    "short_description": "Engineers resilient server-side applications, database architectures, microservices, and secure APIs.",
+    "full_description": "Backend Developers design and maintain the server infrastructure, database queries, business logic, and API contracts that power web applications. They prioritize scalability, data integrity, low-latency execution, authentication security, and reliable integrations with third-party services.",
+    "salary_range": "₹5,50,000 - ₹17,00,000 / $80,000 - $140,000",
+    "job_outlook": "Consistently High Demand across Enterprise and High-Scale Web Services",
+    "primary_domains": ["Backend Development", "Software Engineering", "Databases & Cloud"],
+    "skills": [
+      {"skill_name": "Python", "required_level": 4.5, "importance": 3.0, "is_core": true},
+      {"skill_name": "FastAPI", "required_level": 4.0, "importance": 3.0, "is_core": true},
+      {"skill_name": "Node.js", "required_level": 3.5, "importance": 2.0, "is_core": false},
+      {"skill_name": "PostgreSQL", "required_level": 4.5, "importance": 3.0, "is_core": true},
+      {"skill_name": "SQL", "required_level": 4.5, "importance": 3.0, "is_core": true},
+      {"skill_name": "Redis", "required_level": 3.5, "importance": 2.5, "is_core": false},
+      {"skill_name": "RESTful APIs", "required_level": 4.5, "importance": 3.0, "is_core": true},
+      {"skill_name": "Docker", "required_level": 3.5, "importance": 2.5, "is_core": false},
+      {"skill_name": "Git", "required_level": 4.0, "importance": 2.5, "is_core": true}
+    ],
+    "roadmaps": [
+      {
+        "stage_order": 1,
+        "stage_title": "Backend Language & Core CS",
+        "estimated_weeks": 4,
+        "topics": ["Python / Node.js Asynchronous Programming", "Concurrency, Threads & Event Loops", "File I/O & Networking Fundamentals", "Data Structures for Backend Scale"],
+        "recommended_courses": ["FastAPI - The Complete Course (Udemy)", "Complete Node.js Developer (Zero to Mastery)"],
+        "hands_on_projects": ["Multi-Threaded Web Scraper & Parser", "Command-Line HTTP Client with File Downloads"]
+      },
+      {
+        "stage_order": 2,
+        "stage_title": "Database Architecture & Optimization",
+        "estimated_weeks": 5,
+        "topics": ["PostgreSQL Advanced Schema Design & Normalization", "Indexing Strategies (B-Tree, GIN, Hash)", "ACID Transactions & Isolation Levels", "SQLAlchemy ORM & Migration Tools (Alembic)"],
+        "recommended_courses": ["PostgreSQL Database Administration", "Database Internals: A Deep Dive"],
+        "hands_on_projects": ["High-Concurrency Ticketing Database Schema", "Bank Ledger Service with Atomic Transactions"]
+      },
+      {
+        "stage_order": 3,
+        "stage_title": "Secure API Design & Caching",
+        "estimated_weeks": 5,
+        "topics": ["RESTful Standards & OpenAPI Documentation", "JWT, OAuth2 & API Key Security", "Rate Limiting & CORS Configuration", "Redis Caching & Session Management"],
+        "recommended_courses": ["Designing RESTful APIs (Coursera)", "Redis for Developers"],
+        "hands_on_projects": ["Enterprise Role-Based Access Control (RBAC) API", "Real-Time URL Shortener with Redis Cache & Analytics"]
+      },
+      {
+        "stage_order": 4,
+        "stage_title": "Microservices, Docker & Production Readiness",
+        "estimated_weeks": 5,
+        "topics": ["Monolith to Microservices Patterns", "Message Queues & Background Workers (Celery / RabbitMQ)", "Containerization with Docker & Multi-Stage Builds", "Logging, Metrics & Health Checks"],
+        "recommended_courses": ["Microservices with FastAPI and Docker", "Production-Ready Microservices Architecture"],
+        "hands_on_projects": ["Asynchronous Video Transcoding Service with Queue", "Containerized Full-Featured E-Commerce Backend"]
+      }
+    ]
+  },
+  {
+    "slug": "cloud-engineer",
+    "title": "Cloud Engineer",
+    "category": "Cloud & Infrastructure",
+    "short_description": "Architects, provisions, and administers reliable cloud infrastructure and scalable network services.",
+    "full_description": "Cloud Engineers design and manage computing environments on hyperscale platforms such as AWS, Azure, and Google Cloud. They migrate legacy infrastructure, configure virtual networks, oversee storage buckets and database clusters, manage cloud IAM policies, and optimize infrastructure cost and uptime.",
+    "salary_range": "₹6,00,000 - ₹19,00,000 / $95,000 - $155,000",
+    "job_outlook": "Sustained High Demand as Enterprises Migrate to Hybrid & Multi-Cloud",
+    "primary_domains": ["Cloud & DevOps", "Systems & Infrastructure", "Software Engineering"],
+    "skills": [
+      {"skill_name": "AWS", "required_level": 4.0, "importance": 3.0, "is_core": true},
+      {"skill_name": "Microsoft Azure", "required_level": 3.5, "importance": 2.5, "is_core": false},
+      {"skill_name": "Linux Administration", "required_level": 4.0, "importance": 3.0, "is_core": true},
+      {"skill_name": "Docker", "required_level": 4.0, "importance": 2.5, "is_core": true},
+      {"skill_name": "Terraform", "required_level": 3.5, "importance": 2.5, "is_core": false},
+      {"skill_name": "Network Security", "required_level": 3.5, "importance": 2.5, "is_core": false},
+      {"skill_name": "Python", "required_level": 3.0, "importance": 2.0, "is_core": false},
+      {"skill_name": "Git", "required_level": 3.5, "importance": 2.0, "is_core": false}
+    ],
+    "roadmaps": [
+      {
+        "stage_order": 1,
+        "stage_title": "Linux Systems & Networking Foundations",
+        "estimated_weeks": 4,
+        "topics": ["Linux CLI, Bash Scripting & Systemd", "TCP/IP, DNS, Subnets & CIDR Blocks", "SSH Key Management & Security Firewalls", "User Permissions & Process Monitoring"],
+        "recommended_courses": ["Linux Foundation Certified System Administrator (LFCS)", "Computer Networking Fundamentals"],
+        "hands_on_projects": ["Automated Linux Server Hardening Script", "Local Multi-Tier Network Configuration in VirtualBox"]
+      },
+      {
+        "stage_order": 2,
+        "stage_title": "Core Cloud Services (AWS / Azure)",
+        "estimated_weeks": 6,
+        "topics": ["Compute (EC2, Lambda, VMs)", "Storage (S3, EBS, Azure Blob)", "Virtual Private Clouds (VPC, Security Groups, Route Tables)", "Identity & Access Management (IAM Roles & Policies)"],
+        "recommended_courses": ["AWS Certified Solutions Architect - Associate", "Microsoft Certified: Azure Fundamentals (AZ-900)"],
+        "hands_on_projects": ["High-Availability Web Server across Multiple Availability Zones", "Secure S3 Static Website Hosting with CloudFront CDN"]
+      },
+      {
+        "stage_order": 3,
+        "stage_title": "Infrastructure as Code (IaC)",
+        "estimated_weeks": 5,
+        "topics": ["Terraform Syntax, Providers & Resources", "Managing Terraform State & Remote Backends", "Terraform Modules for Reusability", "CloudFormation & Azure ARM Templates Overview"],
+        "recommended_courses": ["HashiCorp Certified: Terraform Associate", "Automating AWS with Terraform"],
+        "hands_on_projects": ["Complete VPC and Database Cluster Provisioned via Terraform", "Automated Multi-Environment Infrastructure Pipeline"]
+      },
+      {
+        "stage_order": 4,
+        "stage_title": "Cloud Security, Cost Optimization & Monitoring",
+        "estimated_weeks": 4,
+        "topics": ["CloudWatch / CloudTrail Auditing & Alerts", "Cost Allocation Tags & Budget Alarms", "Automated Backup & Disaster Recovery Strategies", "Containerized Cloud Deployment on ECS / AKS"],
+        "recommended_courses": ["AWS Certified Security - Specialty Preparation", "FinOps Certified Practitioner"],
+        "hands_on_projects": ["Automated Cloud Resource Cost Optimization Lambda", "Multi-Region Cloud Failover Demonstration"]
+      }
+    ]
+  },
+  {
+    "slug": "devops-engineer",
+    "title": "DevOps Engineer",
+    "category": "Cloud & Infrastructure",
+    "short_description": "Bridges development and IT operations through automated CI/CD pipelines, container orchestration, and site reliability.",
+    "full_description": "DevOps Engineers streamline the software delivery lifecycle. They build and maintain automated Continuous Integration and Continuous Delivery (CI/CD) pipelines, orchestrate microservices with Kubernetes, manage cloud infrastructure via code, and implement observability systems to guarantee high system uptime and rapid deployment frequency.",
+    "salary_range": "₹6,50,000 - ₹20,00,000 / $100,000 - $160,000",
+    "job_outlook": "Extremely High Demand across Modern Software Organizations",
+    "primary_domains": ["Cloud & DevOps", "Software Engineering", "Systems Administration"],
+    "skills": [
+      {"skill_name": "Docker", "required_level": 4.5, "importance": 3.0, "is_core": true},
+      {"skill_name": "Kubernetes", "required_level": 4.0, "importance": 3.0, "is_core": true},
+      {"skill_name": "CI/CD", "required_level": 4.5, "importance": 3.0, "is_core": true},
+      {"skill_name": "GitHub Actions", "required_level": 4.0, "importance": 2.5, "is_core": true},
+      {"skill_name": "Linux Administration", "required_level": 4.0, "importance": 3.0, "is_core": true},
+      {"skill_name": "Terraform", "required_level": 3.5, "importance": 2.5, "is_core": false},
+      {"skill_name": "AWS", "required_level": 3.5, "importance": 2.5, "is_core": false},
+      {"skill_name": "Git", "required_level": 4.5, "importance": 3.0, "is_core": true}
+    ],
+    "roadmaps": [
+      {
+        "stage_order": 1,
+        "stage_title": "Linux, Shell Scripting & Git Mastery",
+        "estimated_weeks": 4,
+        "topics": ["Linux Process, Storage & Memory Diagnostics", "Bash Scripting & Automation", "Advanced Git Branching & Merge Conflict Resolution", "SSH & Network Diagnostics (curl, netstat, tcpdump)"],
+        "recommended_courses": ["Linux Administration Bootcamp", "Git Complete: The Definitive Step-by-Step Guide"],
+        "hands_on_projects": ["Automated Server Health Check and Alerting Script", "Git Branching Workflow Automation"]
+      },
+      {
+        "stage_order": 2,
+        "stage_title": "Containerization & CI/CD Pipelines",
+        "estimated_weeks": 5,
+        "topics": ["Docker Image Optimization & Multi-Stage Builds", "Docker Compose for Multi-Container Apps", "Continuous Integration with GitHub Actions", "Automated Linting, Unit Testing & Security Scanning"],
+        "recommended_courses": ["Docker Mastery by Bret Fisher", "GitHub Actions - The Complete Guide"],
+        "hands_on_projects": ["Full CI/CD Pipeline for a Web App with Automated Testing", "Multi-Service Containerized Local Development Stack"]
+      },
+      {
+        "stage_order": 3,
+        "stage_title": "Container Orchestration with Kubernetes",
+        "estimated_weeks": 6,
+        "topics": ["Kubernetes Architecture (Pods, Deployments, Services)", "ConfigMaps, Secrets & Persistent Volumes", "Ingress Controllers & Service Discovery", "Helm Package Manager for Kubernetes"],
+        "recommended_courses": ["Certified Kubernetes Administrator (CKA) with Practice Tests", "Kubernetes for Developers"],
+        "hands_on_projects": ["Deploying a Multi-Tier Web App on Minikube / K3s", "Zero-Downtime Rolling Update & Canary Deployment Simulation"]
+      },
+      {
+        "stage_order": 4,
+        "stage_title": "Infrastructure as Code & Observability",
+        "estimated_weeks": 5,
+        "topics": ["Terraform for Cloud Infrastructure Provisioning", "Prometheus & Grafana Metrics Monitoring", "Centralized Logging with ELK / Loki", "Site Reliability Engineering (SLO, SLA, Error Budgets)"],
+        "recommended_courses": ["Terraform for Absolute Beginners", "Monitoring with Prometheus and Grafana"],
+        "hands_on_projects": ["End-to-End GitOps Pipeline with ArgoCD", "Production-Grade Observability Dashboard with Alerts"]
+      }
+    ]
+  },
+  {
+    "slug": "cybersecurity-analyst",
+    "title": "Cybersecurity Analyst",
+    "category": "Security & Infrastructure",
+    "short_description": "Protects digital systems, networks, and sensitive data from cyber threats, attacks, and regulatory vulnerabilities.",
+    "full_description": "Cybersecurity Analysts monitor, defend, and investigate organizational security postures. They analyze network traffic for anomalous behavior, evaluate software vulnerabilities against OWASP benchmarks, conduct penetration simulations, configure intrusion detection systems, and lead rapid incident response operations.",
+    "salary_range": "₹5,50,000 - ₹17,00,000 / $80,000 - $135,000",
+    "job_outlook": "Critical Industry Demand driven by Global Cybersecurity Regulations",
+    "primary_domains": ["Security & Systems", "Networking", "Compliance & Risk"],
+    "skills": [
+      {"skill_name": "Network Security", "required_level": 4.5, "importance": 3.0, "is_core": true},
+      {"skill_name": "Vulnerability Assessment", "required_level": 4.0, "importance": 3.0, "is_core": true},
+      {"skill_name": "OWASP Security Principles", "required_level": 4.0, "importance": 3.0, "is_core": true},
+      {"skill_name": "SIEM Tools", "required_level": 3.5, "importance": 2.5, "is_core": false},
+      {"skill_name": "Penetration Testing", "required_level": 3.5, "importance": 2.5, "is_core": false},
+      {"skill_name": "Ethical Hacking", "required_level": 3.5, "importance": 2.0, "is_core": false},
+      {"skill_name": "Cryptography", "required_level": 3.5, "importance": 2.0, "is_core": false},
+      {"skill_name": "Linux Administration", "required_level": 3.5, "importance": 2.5, "is_core": false}
+    ],
+    "roadmaps": [
+      {
+        "stage_order": 1,
+        "stage_title": "Networking Protocols & Operating System Security",
+        "estimated_weeks": 4,
+        "topics": ["OSI & TCP/IP Model Deep Dive", "Packet Analysis with Wireshark", "Linux Security & File Permissions", "Windows Active Directory & Event Logs"],
+        "recommended_courses": ["CompTIA Security+ (SY0-701) Prep Course", "Practical Network Penetration Testing"],
+        "hands_on_projects": ["Network Traffic Sniffing and Packet Analysis Lab", "Linux Bastion Host Hardening"]
+      },
+      {
+        "stage_order": 2,
+        "stage_title": "Web Application Security & OWASP Top 10",
+        "estimated_weeks": 5,
+        "topics": ["SQL Injection, XSS, CSRF, and SSRF Exploits", "Authentication Flaws & Broken Object Level Authorization", "Burp Suite for Security Testing", "Defensive Coding & Input Sanitization"],
+        "recommended_courses": ["PortSwigger Web Security Academy (Free Hands-on)", "OWASP Top 10 Security Bootcamp"],
+        "hands_on_projects": ["Penetration Testing on DVWA (Damn Vulnerable Web App)", "Remediating Security Flaws in an Insecure Web Service"]
+      },
+      {
+        "stage_order": 3,
+        "stage_title": "Security Monitoring, SIEM & Incident Response",
+        "estimated_weeks": 5,
+        "topics": ["SIEM Architecture (Splunk / Elastic Security)", "Log Aggregation, Parsing & Correlation Rules", "Threat Intelligence Feeds & MITRE ATT&CK Framework", "Incident Response Protocols & Evidence Preservation"],
+        "recommended_courses": ["Splunk Fundamentals", "Certified Incident Handler (EC-Council ECIH)"],
+        "hands_on_projects": ["Configuring Splunk SIEM on a Home Lab Network", "Simulated Ransomware Detection & Containment Runbook"]
+      },
+      {
+        "stage_order": 4,
+        "stage_title": "Vulnerability Management & Professional Defense",
+        "estimated_weeks": 4,
+        "topics": ["Automated Vulnerability Scanning (Nessus / OpenVAS)", "Risk Assessment & CVSS Scoring", "Compliance Frameworks (ISO 27001, SOC 2, GDPR)", "Security Assessment Report Writing"],
+        "recommended_courses": ["Certified Ethical Hacker (CEH) Course", "Cybersecurity Risk Assessment Fundamentals"],
+        "hands_on_projects": ["Enterprise Vulnerability Assessment Audit Report", "TryHackMe / HackTheBox Capstone Defense Walkthrough"]
+      }
+    ]
+  },
+  {
+    "slug": "business-analyst",
+    "title": "Business Analyst",
+    "category": "Business & Strategy",
+    "short_description": "Translates organizational challenges into technical requirements, bridges stakeholders, and designs process improvements.",
+    "full_description": "Business Analysts evaluate organizational processes, interview stakeholders, identify operational bottlenecks, and translate business objectives into functional and non-functional software specifications. They facilitate communication between business units and engineering teams to ensure software delivers tangible value.",
+    "salary_range": "₹5,00,000 - ₹14,00,000 / $70,000 - $115,000",
+    "job_outlook": "Strong and Steady Demand across Consulting, Banking & SaaS",
+    "primary_domains": ["Business Analysis", "Analytics", "Project Management"],
+    "skills": [
+      {"skill_name": "Business Requirements Gathering", "required_level": 4.5, "importance": 3.0, "is_core": true},
+      {"skill_name": "Agile Methodology", "required_level": 4.0, "importance": 3.0, "is_core": true},
+      {"skill_name": "Advanced Excel", "required_level": 4.0, "importance": 3.0, "is_core": true},
+      {"skill_name": "SQL", "required_level": 3.5, "importance": 2.5, "is_core": false},
+      {"skill_name": "Power BI", "required_level": 3.5, "importance": 2.5, "is_core": false},
+      {"skill_name": "Wireframing", "required_level": 3.0, "importance": 2.0, "is_core": false},
+      {"skill_name": "Data Visualization", "required_level": 3.5, "importance": 2.0, "is_core": false}
+    ],
+    "roadmaps": [
+      {
+        "stage_order": 1,
+        "stage_title": "Business Analysis Core & Requirement Elicitation",
+        "estimated_weeks": 3,
+        "topics": ["BABOK Knowledge Areas", "Stakeholder Identification & Interview Techniques", "Creating BRD (Business Requirements Document) & PRD", "SWOT & GAP Analysis Frameworks"],
+        "recommended_courses": ["Entry Certificate in Business Analysis (ECBA) Prep", "Business Analysis Fundamentals (Udemy)"],
+        "hands_on_projects": ["Comprehensive BRD for a Banking Portal Revamp", "Stakeholder Matrix & Communication Strategy Plan"]
+      },
+      {
+        "stage_order": 2,
+        "stage_title": "Agile Methodologies & User Story Writing",
+        "estimated_weeks": 4,
+        "topics": ["Scrum Ceremonies, Sprints & Backlog Grooming", "Writing Effective User Stories with Acceptance Criteria (INVEST)", "Jira & Confluence Project Management", "UML Diagramming (Use Case, Activity, Sequence)"],
+        "recommended_courses": ["Professional Scrum Product Owner (PSPO I)", "Agile with Atlassian Jira"],
+        "hands_on_projects": ["Full Jira Sprint Setup with Epics, Stories & Bugs", "E-Commerce Checkout Process Flow & UML Diagram"]
+      },
+      {
+        "stage_order": 3,
+        "stage_title": "Data-Driven Analysis with SQL & Excel",
+        "estimated_weeks": 4,
+        "topics": ["Excel Financial Modeling & Sensitivity Analysis", "SQL Data Extraction for Business Verification", "Cost-Benefit Analysis & ROI Calculation", "KPI Formulation & Tracking"],
+        "recommended_courses": ["SQL for Business Decision Making", "Financial Modeling in Excel"],
+        "hands_on_projects": ["Software Build vs Buy Financial Feasibility Study", "Customer Acquisition Cost Analysis with SQL"]
+      },
+      {
+        "stage_order": 4,
+        "stage_title": "Prototyping & Business Solution Presentation",
+        "estimated_weeks": 4,
+        "topics": ["Low-Fidelity Wireframing in Figma/Balsamiq", "Power BI Executive Dashboard Creation", "Change Management & User Acceptance Testing (UAT)", "Executive Case Presentation"],
+        "recommended_courses": ["Wireframing and UI Basics for BAs", "Effective Business Communication & Presentation"],
+        "hands_on_projects": ["UAT Test Script Suite and Sign-Off Package", "End-to-End Digital Transformation Business Case"]
+      }
+    ]
+  },
+  {
+    "slug": "database-administrator",
+    "title": "Database Administrator",
+    "category": "Data & Infrastructure",
+    "short_description": "Guarantees database performance, high availability, backup redundancy, security hardening, and data integrity.",
+    "full_description": "Database Administrators (DBAs) maintain the stability, performance, and security of enterprise database environments. They handle index tuning, query plan analysis, automated disaster recovery backups, high-availability replication clusters, database user permissions, and schema migration rollouts.",
+    "salary_range": "₹5,50,000 - ₹16,00,000 / $80,000 - $130,000",
+    "job_outlook": "Steady Demand for Mission-Critical Enterprise Reliability",
+    "primary_domains": ["Databases", "Systems Administration", "Data Management"],
+    "skills": [
+      {"skill_name": "SQL", "required_level": 5.0, "importance": 3.0, "is_core": true},
+      {"skill_name": "PostgreSQL", "required_level": 4.5, "importance": 3.0, "is_core": true},
+      {"skill_name": "MySQL", "required_level": 4.0, "importance": 2.5, "is_core": false},
+      {"skill_name": "Linux Administration", "required_level": 4.0, "importance": 3.0, "is_core": true},
+      {"skill_name": "Redis", "required_level": 3.5, "importance": 2.0, "is_core": false},
+      {"skill_name": "Docker", "required_level": 3.0, "importance": 2.0, "is_core": false}
+    ],
+    "roadmaps": [
+      {
+        "stage_order": 1,
+        "stage_title": "Advanced SQL & Relational Theory",
+        "estimated_weeks": 4,
+        "topics": ["Relational Algebra & Normalization (1NF to BCNF)", "Complex Query Execution & Explain Plans", "Transactions, Locks & Deadlock Detection", "Stored Procedures, Triggers & Views"],
+        "recommended_courses": ["PostgreSQL High Performance", "Mastering SQL Subqueries and Joins"],
+        "hands_on_projects": ["Banking Schema with Automated Audit Triggers", "Query Optimization Exercise reducing execution time by 80%"]
+      },
+      {
+        "stage_order": 2,
+        "stage_title": "Database Architecture & Storage Engines",
+        "estimated_weeks": 5,
+        "topics": ["B-Tree & Hash Index Internals", "WAL (Write-Ahead Logging) & Checkpoints", "PostgreSQL / MySQL Configuration Tuning", "Memory Management (shared_buffers, work_mem)"],
+        "recommended_courses": ["PostgreSQL Administration Essential Training", "MySQL DBA Certification Preparation"],
+        "hands_on_projects": ["Production Database Server Installation & Hardening", "Automated Benchmark Testing with pgbench"]
+      },
+      {
+        "stage_order": 3,
+        "stage_title": "High Availability, Replication & Backups",
+        "estimated_weeks": 5,
+        "topics": ["Physical & Logical Streaming Replication", "Failover Automation with Patroni / keepalived", "Point-in-Time Recovery (PITR) & pg_dump Backups", "Disaster Recovery Testing Strategies"],
+        "recommended_courses": ["Database High Availability and Replication", "Enterprise Backup and Recovery Strategies"],
+        "hands_on_projects": ["Primary-Replica PostgreSQL Streaming Cluster", "Automated Daily Encrypted Cloud Backup Script with Alerts"]
+      },
+      {
+        "stage_order": 4,
+        "stage_title": "Security, Monitoring & Enterprise Maintenance",
+        "estimated_weeks": 4,
+        "topics": ["Database User Roles, Privileges & SSL Enforcement", "Monitoring Query Latency with pg_stat_statements", "Table Partitioning for Large Scale Data", "Live Zero-Downtime Migration Execution"],
+        "recommended_courses": ["Database Security and Auditing", "Database Monitoring with Prometheus"],
+        "hands_on_projects": ["Partitioned Multi-Million Record Time-Series Database", "Automated Maintenance Cron Jobs (VACUUM, REINDEX, Health)"]
+      }
+    ]
+  },
+  {
+    "slug": "business-intelligence-analyst",
+    "title": "Business Intelligence Analyst",
+    "category": "Data & Artificial Intelligence",
+    "short_description": "Builds enterprise reporting ecosystems, data cubes, ETL pipelines, and strategic visualization portals.",
+    "full_description": "Business Intelligence Analysts engineer analytical data models and dynamic reporting systems. They design data warehouses, build reliable ETL pipelines, author complex business metric calculations in DAX/SQL, and curate executive dashboards that empower leadership to track strategic KPIs in real time.",
+    "salary_range": "₹5,00,000 - ₹15,00,000 / $75,000 - $125,000",
+    "job_outlook": "Strong Demand driven by Enterprise Data Modernization",
+    "primary_domains": ["Business Intelligence", "Analytics", "Data Warehousing"],
+    "skills": [
+      {"skill_name": "Power BI", "required_level": 4.5, "importance": 3.0, "is_core": true},
+      {"skill_name": "SQL", "required_level": 4.5, "importance": 3.0, "is_core": true},
+      {"skill_name": "Data Warehousing", "required_level": 4.0, "importance": 3.0, "is_core": true},
+      {"skill_name": "ETL Processes", "required_level": 4.0, "importance": 3.0, "is_core": true},
+      {"skill_name": "Tableau", "required_level": 3.5, "importance": 2.0, "is_core": false},
+      {"skill_name": "Advanced Excel", "required_level": 4.0, "importance": 2.5, "is_core": false},
+      {"skill_name": "Data Visualization", "required_level": 4.0, "importance": 2.5, "is_core": true}
+    ],
+    "roadmaps": [
+      {
+        "stage_order": 1,
+        "stage_title": "SQL Analytics & Relational Modeling",
+        "estimated_weeks": 4,
+        "topics": ["Advanced SQL Aggregations & Window Functions", "Data Modeling Fundamentals", "Star Schema vs Snowflake Schema", "Fact & Dimension Table Design"],
+        "recommended_courses": ["Data Modeling for Business Intelligence", "Advanced SQL for Data Analysts"],
+        "hands_on_projects": ["Dimensional Sales Data Mart Schema Design", "Complex Analytical SQL Query Suite"]
+      },
+      {
+        "stage_order": 2,
+        "stage_title": "ETL Engineering & Data Pipelines",
+        "estimated_weeks": 5,
+        "topics": ["ETL Architecture & Incremental Loads", "Data Transformation with Power Query", "Python Automation for Data Ingestion", "Data Quality Auditing & Error Handling"],
+        "recommended_courses": ["ETL and Data Pipelines with Shell, Airflow and Kafka", "Building Data Pipelines with Python"],
+        "hands_on_projects": ["Automated Multi-Source CSV/API Ingestion Pipeline", "Data Cleaning and Dimension Enrichment Pipeline"]
+      },
+      {
+        "stage_order": 3,
+        "stage_title": "Enterprise Power BI & DAX Mastery",
+        "estimated_weeks": 5,
+        "topics": ["Advanced DAX (CALCULATE, Time Intelligence, FILTER)", "Row-Level Security (RLS) Implementation", "Power BI Service Workspaces & Automated Refresh", "Performance Tuning with Tabular Editor"],
+        "recommended_courses": ["Mastering DAX (SQLBI - Marco Russo & Alberto Ferrari)", "PL-300: Microsoft Power BI Data Analyst"],
+        "hands_on_projects": ["Enterprise Financial Performance Dashboard with RLS", "Supply Chain Inventory BI Suite with Time Intelligence"]
+      },
+      {
+        "stage_order": 4,
+        "stage_title": "Modern Cloud Data Warehousing",
+        "estimated_weeks": 4,
+        "topics": ["Cloud Data Warehouses (Snowflake, BigQuery)", "Data Governance & Data Cataloging", "Executive Storytelling with Visual Analytics", "Portfolio Presentation"],
+        "recommended_courses": ["Snowflake Essentials", "Data Storytelling and Executive Reporting"],
+        "hands_on_projects": ["End-to-End Cloud Data Warehouse BI Implementation", "Live Published BI Portfolio with Case Study Documentation"]
+      }
+    ]
+  },
+  {
+    "slug": "ui-ux-designer",
+    "title": "UI/UX Designer",
+    "category": "Design & Product",
+    "short_description": "Designs intuitive, accessible, and aesthetically engaging digital experiences through user research and design systems.",
+    "full_description": "UI/UX Designers solve user interaction problems through human-centered design. They conduct user research interviews, synthesize empathy maps and personas, build wireframes, design comprehensive component libraries in Figma, test interactive prototypes with real users, and hand off pixel-perfect designs to frontend engineers.",
+    "salary_range": "₹4,50,000 - ₹15,00,000 / $70,000 - $125,000",
+    "job_outlook": "High Demand across Product Companies, SaaS, and Digital Agencies",
+    "primary_domains": ["UI/UX & Design", "Product Design", "Frontend Engineering"],
+    "skills": [
+      {"skill_name": "Figma", "required_level": 4.5, "importance": 3.0, "is_core": true},
+      {"skill_name": "Wireframing", "required_level": 4.5, "importance": 3.0, "is_core": true},
+      {"skill_name": "Prototyping", "required_level": 4.5, "importance": 3.0, "is_core": true},
+      {"skill_name": "User Research", "required_level": 4.0, "importance": 3.0, "is_core": true},
+      {"skill_name": "Design Systems", "required_level": 4.0, "importance": 3.0, "is_core": true},
+      {"skill_name": "Usability Testing", "required_level": 3.5, "importance": 2.5, "is_core": false},
+      {"skill_name": "HTML5", "required_level": 2.5, "importance": 1.5, "is_core": false},
+      {"skill_name": "CSS3", "required_level": 2.5, "importance": 1.5, "is_core": false}
+    ],
+    "roadmaps": [
+      {
+        "stage_order": 1,
+        "stage_title": "Design Principles & User Experience Fundamentals",
+        "estimated_weeks": 3,
+        "topics": ["Visual Hierarchy, Contrast, Balance & Spacing", "Typography Pairing & Modern Color Theory", "Gestalt Principles of Visual Perception", "Design Thinking Framework (Empathize to Test)"],
+        "recommended_courses": ["Google UX Design Professional Certificate (Coursera)", "Refactoring UI by Adam Wathan & Steve Schoger"],
+        "hands_on_projects": ["Redesigning a Friction-Heavy Mobile Screen", "Visual Style Guide and Mood Board Creation"]
+      },
+      {
+        "stage_order": 2,
+        "stage_title": "User Research & Information Architecture",
+        "estimated_weeks": 4,
+        "topics": ["User Interviews, Personas & Empathy Mapping", "Customer Journey Maps & User Flows", "Card Sorting & Information Architecture", "Low-Fidelity Wireframing in Figma"],
+        "recommended_courses": ["User Research Fundamentals (Interaction Design Foundation)", "Information Architecture for Designers"],
+        "hands_on_projects": ["Food Delivery App User Flow & Low-Fidelity Wireframe Suite", "User Research Synthesis & Problem Statement Deck"]
+      },
+      {
+        "stage_order": 3,
+        "stage_title": "High-Fidelity UI & Design Systems in Figma",
+        "estimated_weeks": 5,
+        "topics": ["Figma Auto-Layout & Component Properties", "Design Tokens (Colors, Typography, Elevation, Spacing)", "Building Scalable Component Libraries", "Creating Interactive Clickable Prototypes"],
+        "recommended_courses": ["Figma Advanced Mastery (DesignCode)", "Building Design Systems in Figma"],
+        "hands_on_projects": ["Complete SaaS Dashboard Design System with 40+ Components", "Mobile Banking App High-Fidelity Prototype with Micro-Interactions"]
+      },
+      {
+        "stage_order": 4,
+        "stage_title": "Usability Testing, Developer Handoff & Portfolio",
+        "estimated_weeks": 4,
+        "topics": ["Usability Testing Sessions & Cognitive Walkthroughs", "Synthesizing Feedback & Iterative Refinement", "Figma Dev Mode & Design Tokens Handoff", "Publishing In-Depth UX Case Studies"],
+        "recommended_courses": ["Usability Testing: Step-by-Step (Nielsen Norman Group)", "Building an Irresistible UX Portfolio"],
+        "hands_on_projects": ["End-to-End Mobile App Case Study with Usability Test Findings", "Live Web Portfolio Showcasing 2 Complete Case Studies"]
+      }
+    ]
+  }
+]
