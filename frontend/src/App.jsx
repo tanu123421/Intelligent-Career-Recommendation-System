@@ -28,26 +28,44 @@ import {
 } from 'lucide-react'
 
 // Backend API configuration:
-// Uses relative '/api' which Vite proxies to http://127.0.0.1:8000, or direct URL fallback.
-const DIRECT_API_HOST = 'http://127.0.0.1:8000'
+// - Production (Vercel): set VITE_API_URL to the Render backend origin (no trailing /api).
+// - Local Vite dev: leave VITE_API_URL unset and use the /api proxy in vite.config.js.
+const LOCAL_API_HOST = 'http://127.0.0.1:8000'
+
+function resolveApiBase() {
+  const raw = (import.meta.env.VITE_API_URL || '').trim()
+  if (!raw) return ''
+  // Origin only: strip trailing slash and accidental /api suffix to avoid /api/api/v1/...
+  return raw.replace(/\/$/, '').replace(/\/api$/i, '')
+}
+
+const API_BASE = resolveApiBase()
+
+function getApiTargetLabel() {
+  if (API_BASE) return API_BASE
+  if (import.meta.env.DEV) return LOCAL_API_HOST
+  return 'VITE_API_URL (not set in this build)'
+}
 
 async function apiFetch(path, options = {}) {
-  if (import.meta.env.VITE_API_URL) {
-    const base = import.meta.env.VITE_API_URL.replace(/\/$/, '')
-    return fetch(`${base}${path}`, options)
+  const normalizedPath = path.startsWith('/') ? path : `/${path}`
+
+  // Prefer explicit backend URL baked in at build time (Vercel Production / Preview).
+  if (API_BASE) {
+    return fetch(`${API_BASE}${normalizedPath}`, options)
   }
 
-  // 1. Try relative path (works with Vite proxy or production reverse proxy)
-  try {
-    const res = await fetch(path, options)
-    return res
-  } catch (err) {
-    // 2. If relative path fails, fallback to direct backend host
-    if (!path.startsWith('http')) {
-      return fetch(`${DIRECT_API_HOST}${path}`, options)
+  // Local development: relative /api path goes through the Vite proxy.
+  if (import.meta.env.DEV) {
+    try {
+      return await fetch(normalizedPath, options)
+    } catch {
+      return fetch(`${LOCAL_API_HOST}${normalizedPath}`, options)
     }
-    throw err
   }
+
+  // Production build without VITE_API_URL — do not fall back to localhost.
+  return fetch(normalizedPath, options)
 }
 
 const initialSkills = [
@@ -138,8 +156,13 @@ export default function App() {
       setBackendStatus('Responding with warning')
       setIsHealthy(false)
     } catch {
-      setBackendStatus('Offline — start the FastAPI backend')
-      setBackendDetails('Run: python -m uvicorn backend.app.main:app --reload')
+      if (import.meta.env.DEV) {
+        setBackendStatus('Offline — start the FastAPI backend')
+        setBackendDetails('Run: python -m uvicorn backend.app.main:app --reload')
+      } else {
+        setBackendStatus('Offline — cannot reach backend API')
+        setBackendDetails(`Expected API at ${getApiTargetLabel()}. Check VITE_API_URL and Render CORS_ORIGINS.`)
+      }
       setIsHealthy(false)
     } finally {
       setIsCheckingHealth(false)
@@ -348,9 +371,11 @@ export default function App() {
       }, 100)
     } catch (err) {
       if (err.name === 'TypeError' && err.message.toLowerCase().includes('fetch')) {
+        const target = getApiTargetLabel()
         setError(
-          'Unable to reach backend service at http://127.0.0.1:8000.\n' +
-          'Please ensure FastAPI is running with: python -m uvicorn backend.app.main:app --reload'
+          import.meta.env.DEV
+            ? `Unable to reach backend service at ${target}.\nPlease ensure FastAPI is running with: python -m uvicorn backend.app.main:app --reload`
+            : `Unable to reach backend service at ${target}.\nConfirm VITE_API_URL is set on Vercel, redeploy the frontend, and allow this Vercel origin in Render CORS_ORIGINS.`
         )
       } else {
         setError(err.message || 'An unexpected error occurred while processing your assessment.')

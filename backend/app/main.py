@@ -33,10 +33,12 @@ app = FastAPI(
 )
 
 # CORS Middleware setup
+# - CORS_ORIGINS env: exact allowed origins (include your Vercel URL in production)
+# - regex: local Vite ports + any https://*.vercel.app deployment
 app.add_middleware(
     CORSMiddleware,
     allow_origins=settings.cors_origins_list or ["*"],
-    allow_origin_regex=r"^https?://(localhost|127\.0\.0\.1)(:\d+)?$",
+    allow_origin_regex=r"^https?://(localhost|127\.0\.0\.1)(:\d+)?$|^https://([\w-]+\.)*vercel\.app$",
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
